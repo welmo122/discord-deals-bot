@@ -1,0 +1,23 @@
+2026-06-21 18:19:11,794 [INFO] Starting Discord Deals Bot loop.
+2026-06-21 18:19:11,795 [INFO] Steam threshold: 75%+ | Check interval: 4h
+2026-06-21 18:19:11,795 [INFO] Checking Steam deals...
+2026-06-21 18:23:06,405 [INFO] Starting Discord Deals Bot loop.
+2026-06-21 18:23:06,406 [INFO] Steam threshold: 75%+ | Check interval: 4h
+2026-06-21 18:23:06,407 [INFO] Checking Steam deals...
+2026-06-21 18:23:07,092 [INFO] Steam: found 1 deal(s) >= 75%.
+2026-06-21 18:23:14,837 [INFO] Checking Epic Games free games...
+2026-06-21 18:23:15,556 [INFO] Epic: found 2 free game(s).
+2026-06-21 18:23:19,238 [INFO] Done. Posted 3 new deal(s).
+2026-06-21 18:23:19,238 [INFO] Sleeping for 4 hour(s)...
+2026-06-21 18:43:02,860 [INFO] Starting Discord Deals Bot loop.
+2026-06-21 18:43:02,861 [INFO] Steam threshold: 60%+ | Check interval: 4h
+2026-06-21 18:43:02,873 [INFO] Checking Steam deals...
+2026-06-21 18:43:03,394 [INFO] Steam: found 5 deal(s) >= 60%.
+2026-06-21 18:43:03,394 [ERROR] No Discord webhook URL configured. Set DISCORD_WEBHOOK_URL or edit WEBHOOK_URL in the script.
+2026-06-21 18:43:03,395 [ERROR] No Discord webhook URL configured. Set DISCORD_WEBHOOK_URL or edit WEBHOOK_URL in the script.
+2026-06-21 18:43:03,395 [ERROR] No Discord webhook URL configured. Set DISCORD_WEBHOOK_URL or edit WEBHOOK_URL in the script.
+2026-06-21 18:43:03,395 [ERROR] No Discord webhook URL configured. Set DISCORD_WEBHOOK_URL or edit WEBHOOK_URL in the script.
+2026-06-21 18:43:03,395 [INFO] Checking Epic Games free games...
+2026-06-21 18:43:04,957 [INFO] Epic: found 2 free game(s).
+2026-06-21 18:43:04,960 [INFO] Done. Posted 0 new deal(s).
+2026-06-21 18:43:04,961 [INFO] Sleeping for 4 hour(s)...
